@@ -35,7 +35,7 @@ is generated. Include it when reporting a failure. Errors generally use:
 | --- | --- |
 | 400 / 413 / 415 | Invalid JSON / body over 1 MB / unsupported body encoding |
 | 401 / 403 | Authentication / scope failure |
-| 404 | Unknown route or tenant-owned object; archived limit updates also return 404 |
+| 404 | Unknown route or tenant-scoped object; archived limit updates also return 404 |
 | 409 | Idempotency conflict, subscription overlap, rotation in progress, replay blocked/capped, archive restrictions |
 | 422 | Request/query validation failure |
 | 429 | Rate limit; currently 300 requests/minute per client IP per API process |

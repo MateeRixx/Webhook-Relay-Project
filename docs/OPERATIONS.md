@@ -144,7 +144,7 @@ chmod 700 backups
 
 For the production stack use the same `--env-file`/`-f` arguments. Dumps contain
 payloads and encrypted or development plaintext secrets. Test restores into a
-separate empty DB with `pg_restore --no-owner --exit-on-error`, isolated workers
+separate empty DB with `pg_restore --exit-on-error`, isolated workers
 and controlled receivers before trusting a backup. Never resume restored real
 subscriptions blindly: at-least-once effects may repeat. Redis can be reconstructed
 from durable eligible rows, but is still persisted for normal recovery.
